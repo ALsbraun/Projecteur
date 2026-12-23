@@ -30,7 +30,7 @@ BuildRequires:  pkgconf-pkg-config
 %if "%{projecteur_desktop}" == "gnome"
 BuildRequires:  pkgconfig(gio-2.0)
 BuildRequires:  nlohmann_json-devel >= 3.10
-BuildRequires:  nodejs24
+BuildRequires:  nodejs26
 BuildRequires:  gjs
 BuildRequires:  dbus-1-daemon
 BuildRequires:  glibc-locale
